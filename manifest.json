@@ -1,0 +1,24 @@
+{
+  "name": "Portal RDM - MAS DARUL HIKMAH",
+  "short_name": "RDM Sekolah",
+  "description": "Portal Akses Rapor Digital Madrasah MAS DARUL HIKMAH",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f0f4f8",
+  "theme_color": "#15803d",
+  "icons": [
+    {
+      "src": "icon-192.png?v=20261209195706",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png?v=20261209195706",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
